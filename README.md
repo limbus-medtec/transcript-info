@@ -15,6 +15,7 @@ This repository provides lists RefSeq transcripts with mapping issues for specif
 ### hg38 (GRCh38)
 - [hg38 (GRCh38) RefSeq alignment 2023-03](./hg38/refseq-2023-03/)
 - [hg38 (GRCh38) RefSeq alignment 2024-08](./hg38/refseq-2024-08/)
+- [hg38 (GRCh38) RefSeq alignment 2025-08](./hg38/refseq-2025-08/)
 
 ## How to contribute
 
